@@ -18,7 +18,7 @@ This is the summary page for the Excellent Sign Language Works.
 - [2026] SLP: **Stable Signer V3**: https://signerx.github.io/Stable-Signer-V3
 - [2026] SLP: **Stable Signer**: https://stablesigner.github.io | ACL 2026 Best Candidate & ICCV 2025 Demo
 - [2025] SLR: **SignXray**: https://signerx.github.io/SignXray/
-- [2024] SLP: **SignLLM**: https://signllm.github.io | ICCV 2025 CV4A11y
+- [2024] SLP: **SignLLM**: https://signerx.github.io/SignLLM/ | ICCV 2025 CV4A11y
 - [2023] SLP: **SignDiff**: https://signerx.github.io/SignDiff/ | IEEE FG 2025 FM
 
 **Data:** 
@@ -54,9 +54,9 @@ This is the summary page for the Excellent Sign Language Works.
 }
 
 
-%SignX
-@misc{fang2026signxcontinuoussignrecognition,
-      title={SignX: Continuous Sign Recognition in Compact Pose-Rich Latent Space}, 
+%SignXray
+@misc{fang2026signxrayplugandplaysignencoding,
+      title={SignXray: Plug-and-Play Sign Encoding in a Face-Hand-Body Multi-Prior Space},
       author={Sen Fang and Yalin Feng and Chunyu Sui and Hongbin Zhong and Yanxin Zhang and Hongwei Yi and Hezhen Hu and Dimitris N. Metaxas},
       year={2026},
       eprint={2504.16315},
